@@ -1,45 +1,31 @@
-<!doctype html>
-<html lang="id">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Bagikan katalog, catat pesanan, dan pantau uang usaha dari HP.">
-<title>Toko Saku — Katalog dan catatan usaha</title>
-<link rel="stylesheet" href="css/style.css">
-<script defer src="js/core.js"></script><script defer src="js/public.js"></script>
-<script type="module" src="js/motion.js"></script>
-</head>
-<body data-page="home">
-<a class="skip" href="#utama">Ke konten utama</a>
-<header class="site-head"><nav class="wrap topbar" aria-label="Navigasi utama">
-<a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">▤</span> Toko<span>Saku</span></a>
-<div class="toplinks"><a href="#fitur">Fitur</a><a href="catalog.html">Contoh Katalog</a><a href="#artikel">Artikel</a></div>
-<a class="button compact" href="admin.html">Coba Dashboard <span aria-hidden="true">↗</span></a>
-</nav></header>
-<main id="utama">
-<section class="hero wrap">
-<div class="hero-copy"><p class="eyebrow"><span></span> UNTUK USAHA KECIL INDONESIA</p>
-<h1>Katalog dan catatan usahamu, <em>dalam satu tempat.</em></h1>
-<p class="lead">Bagikan katalog supaya pelanggan bisa memilih produk lewat HP. Catat pesanan dan pengeluaran untuk melihat ke mana uang usahamu bergerak.</p>
-<div class="actions"><a class="button" href="admin.html">Coba Dashboard <span aria-hidden="true">↗</span></a><a class="text-link" href="catalog.html">Lihat Contoh Katalog <span aria-hidden="true">→</span></a></div></div>
-<div class="hero-visual" aria-label="Contoh tampilan katalog dan ringkasan kas">
-<div class="visual-label">TOKO SAKU / DEMO</div>
-<div class="phone"><div class="phone-top"><span>Dapur Rara</span><span aria-hidden="true">☰</span></div><img src="assets/klasik.webp" alt="Brownies fudgy klasik bertumpuk" width="600" height="460" fetchpriority="high"><div class="phone-body"><strong>Brownies Fudgy Klasik</strong><small>Rp48.000</small><span>Pesan via WhatsApp</span></div></div>
-<div class="cash-preview"><small>Ringkasan kas hari ini</small><strong id="preview-net">Rp144.000</strong><div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Selisih kas</span></div>
-</div>
-</section>
-<section class="wrap section" id="fitur"><div class="section-head"><div><p class="eyebrow">TENTANG TOKO SAKU</p><h2>Dari katalog sampai catatan kas.</h2></div><p>Bagikan katalog, catat pesanan, dan pantau uang usaha dari HP.</p></div>
-<div class="three">
-<article class="feature"><span class="tile-icon" aria-hidden="true">▦</span><h3>Katalog Online</h3><p>Tampilkan foto, harga, dan stok. Pelanggan bisa memilih produk lalu menyiapkan pesan WhatsApp.</p></article>
-<article class="feature"><span class="tile-icon" aria-hidden="true">≡</span><h3>Catat Pesanan</h3><p>Simpan pesanan yang sudah disepakati dan tandai lunas saat pembayarannya diterima.</p></article>
-<article class="feature"><span class="tile-icon" aria-hidden="true">↗</span><h3>Pantau Arus Kas</h3><p>Lihat pemasukan, pengeluaran, dan selisih kas pada periode yang kamu pilih.</p></article>
-</div></section>
-<section class="showcase"><div class="wrap section"><div class="section-head"><div><p class="eyebrow">CONTOH KATALOG</p><h2 id="showcase-title">Brownies dari Dapur Rara</h2></div><a class="text-link" href="catalog.html">Buka katalog <span aria-hidden="true">→</span></a></div><div id="showcase" class="three" aria-live="polite">Memuat produk…</div></div></section>
-<section class="wrap section" id="artikel"><div class="section-head"><div><p class="eyebrow">ARTIKEL</p><h2>Kabar &amp; panduan usaha</h2></div></div><div id="posts" class="post-list" aria-live="polite">Memuat artikel…</div></section>
-<section class="wrap section testimonials"><div class="section-head"><h2>Contoh testimoni</h2></div><div class="three">
-<figure><blockquote>“Pelanggan bisa lihat harga dan stok sebelum chat. Saya tinggal konfirmasi pesanannya.”</blockquote><figcaption><strong>Rara</strong> · Penjual brownies rumahan</figcaption></figure>
-<figure><blockquote>“Saya bisa cek siapa yang belum bayar sebelum mulai produksi.”</blockquote><figcaption><strong>Dewi</strong> · Pemilik usaha katering</figcaption></figure>
-<figure><blockquote>“Uang untuk bahan dan kemasan sekarang tercatat dalam satu tempat.”</blockquote><figcaption><strong>Fikri</strong> · Penjual kopi botolan</figcaption></figure>
-</div></section>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toko Saku — Katalog dan catatan usaha dari HP</title><meta name="description" content="Bagikan katalog, catat pesanan, dan pantau uang usaha dari HP.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Toko Saku</a><nav aria-label="Utama"><a href="#fitur">Fitur</a><a href="catalog.html">Contoh Katalog</a><a href="#artikel">Artikel</a><a class="btn sm" href="admin.html">Coba Dashboard</a></nav></div></header>
+<main>
+<section class="hero"><canvas id="fx" aria-hidden="true"></canvas><div class="wrap grid g2" style="position:relative;align-items:center">
+<div><h1 style="font-size:2.3rem">Katalog dan catatan usahamu, dalam satu tempat.</h1>
+<p>Bagikan katalog produk ke pelanggan WhatsApp. Pantau pemasukan dan pengeluaran dari HP.</p>
+<p class="muted">Toko Saku membantu penjual rumahan seperti usaha brownies, kue, dan katering.</p>
+<div class="row"><a class="btn" href="admin.html">Coba Dashboard</a><a href="catalog.html">Lihat Contoh Katalog</a></div></div>
+<div class="grid g2" aria-label="Pratinjau produk"><div class="card"><strong>Katalog</strong><div class="pic">🍫</div><div>Brownies Fudgy Box</div><div class="price">Rp85.000</div></div>
+<div class="card olive"><strong>Arus Kas</strong><p class="muted" style="color:var(--navy)">Pemasukan</p><div class="num">Rp660.000</div><p class="muted" style="color:var(--navy)">Selisih Kas</p><div class="num">Rp255.000</div></div></div></div></section>
+<section id="fitur"><div class="wrap"><h2>Fitur untuk usaha kecil</h2><div class="grid g3">
+<div class="card"><h3>Katalog Online</h3><p>Tampilkan foto, harga, dan stok. Pelanggan memesan lewat WhatsApp.</p></div>
+<div class="card"><h3>Catat Pesanan</h3><p>Catat pesanan yang sudah dikonfirmasi dan tandai lunas saat uang masuk.</p></div>
+<div class="card"><h3>Pantau Arus Kas</h3><p>Lihat pemasukan, pengeluaran, dan selisih kas per periode.</p></div></div></div></section>
+<section><div class="wrap"><h2>Contoh produk</h2><div id="showcase" class="grid g4" aria-live="polite">Memuat…</div><p><a href="catalog.html">Lihat katalog lengkap →</a></p></div></section>
+<section id="artikel"><div class="wrap"><h2>Kabar terbaru</h2><div id="posts" class="grid g3"></div></div></section>
+<section><div class="wrap"><h2>Contoh testimoni</h2><p class="muted">Contoh testimoni fiktif untuk demo.</p><div class="grid g3">
+<figure class="card"><blockquote style="margin:0">“Sekarang saya tahu untung rugi tiap minggu.”</blockquote><figcaption class="muted">Rina — Pemilik toko brownies</figcaption></figure>
+<figure class="card"><blockquote style="margin:0">“Pelanggan tinggal lihat katalog, tidak tanya harga satu-satu.”</blockquote><figcaption class="muted">Hesti — Penjual kue kering</figcaption></figure>
+<figure class="card"><blockquote style="margin:0">“Catatan ongkir dan kemasan jadi rapi.”</blockquote><figcaption class="muted">Joko — Katering rumahan</figcaption></figure></div></div></section>
 </main>
-<footer><div class="wrap footer-grid"><div><a class="brand" href="index.html">Toko Saku</a><p>Bagikan katalog, catat pesanan, dan pantau uang usaha dari HP.</p></div><div><a href="#fitur">Fitur</a><a href="catalog.html">Contoh Katalog</a><a href="#artikel">Artikel</a></div><div><p>Kontak contoh<br>halo@tokosaku.example</p><p>© <span id="year">2026</span> Toko Saku</p></div></div></footer>
-</body></html>
+<footer><div class="wrap"><strong>Toko Saku</strong><p><a href="catalog.html">Katalog</a> · <a href="admin.html">Dashboard</a> · <a href="#fitur">Fitur</a></p><p class="muted">Kontak contoh: halo@tokosaku.example · © 2026 Toko Saku (demo)</p></div></footer>
+<script src="store.js"></script>
+<script>
+$('#showcase').innerHTML=DB.products.filter(p=>p.avail).slice(0,4).map(p=>`<div class="card">${pic(p)}<div>${esc(p.name)}</div><div class="price">${rp(p.price)}</div></div>`).join('')||'<p>Belum ada produk.</p>';
+const ps=DB.posts.filter(p=>p.status==='published').sort((a,b)=>b.date.localeCompare(a.date));
+$('#posts').innerHTML=ps.map(p=>`<article class="card"><h3>${esc(p.title)}</h3><p class="muted">${fd(p.date)}</p><p>${esc(p.content)}</p></article>`).join('')||'<p>Belum ada artikel.</p>';
+</script><script type="module" src="fx.js"></script></body></html>

@@ -1,20 +1,7 @@
-<!doctype html>
-<html lang="id">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dashboard Pemilik — Toko Saku</title><link rel="stylesheet" href="css/style.css">
-<script defer src="js/core.js"></script><script defer src="js/admin.js"></script></head>
-<body data-page="admin">
-<a class="skip" href="#utama">Ke konten utama</a>
-<header class="site-head"><div class="wrap topbar"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">▤</span> Toko<span>Saku</span></a><div class="actions"><a href="catalog.html">Lihat katalog ↗</a><button class="button secondary compact" id="logout" hidden>Keluar</button></div></div></header>
-<main id="utama" class="wrap admin-main">
-<section id="login" class="login panel" hidden><p class="eyebrow">DASHBOARD PEMILIK</p><h1>Masuk demo</h1><p>Jelajahi dashboard dengan data contoh Dapur Rara tanpa memasukkan kredensial.</p><button id="enter" class="button">Masuk sebagai pemilik demo</button></section>
-<p id="loading" role="status">Memuat dashboard…</p>
-<p class="notice">Versi demo. Data tersimpan di browser dan alamat situs yang sama. Katalog di perangkat lain menampilkan data contoh bawaan. Untuk membagikan perubahan toko ke pelanggan, diperlukan server dan penyimpanan bersama.</p>
-<div id="dashboard" class="dashboard" hidden>
-<nav id="admin-nav" aria-label="Menu dashboard"></nav>
-<section id="panel" aria-labelledby="panel-title"></section>
-</div>
-<p id="feedback" class="feedback" role="status"></p>
-</main>
-<dialog id="editor" aria-labelledby="editor-title"><form id="edit-form"><h2 id="editor-title"></h2><div id="fields" class="fields"></div><p id="form-error" role="alert" class="error"></p><div class="actions"><button type="submit" class="button">Simpan</button><button type="button" id="cancel" class="button secondary">Batal</button></div></form></dialog>
-</body></html>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard — Toko Saku</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Toko Saku</a><nav><a href="catalog.html">Katalog</a><button class="btn sm ghost" id="out" hidden>Keluar</button></nav></div></header>
+<main class="wrap" style="padding-top:1rem"><div id="login" class="card" hidden style="max-width:460px;margin:2rem auto"><h1>Masuk Demo</h1><p>Ini login <strong>demonstrasi</strong>. Tidak ada kredensial asli dan tidak aman untuk produksi.</p><button class="btn" id="in">Masuk sebagai Pemilik Demo</button></div>
+<div id="app" hidden><div class="notice">Data tersimpan di browser dan origin ini saja. Tidak disinkronkan ke perangkat lain atau pelanggan lain.</div><div class="tabs" id="tabs" role="tablist"></div><div id="main" aria-live="polite"></div></div>
+<dialog id="dlg"></dialog></main>
+<script src="store.js"></script><script src="admin.js"></script></body></html>
